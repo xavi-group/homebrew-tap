@@ -1,22 +1,22 @@
 class Bb < Formula
   desc "blackbear CLI — your life, from the terminal"
   homepage "https://blackbear.app/agents/"
-  version "1.12.0"
+  version "1.12.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.0/bb-v1.12.0-darwin-arm64.tar.gz"
-      sha256 "d93e80e5c60abaf8b69f8af7f86ef7b30c1ce0a206bf3794cd298f3e526f0677"
+      url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.1/bb-v1.12.1-darwin-arm64.tar.gz"
+      sha256 "0e4d5dcfee65837a61b33314f7108f77996d0c032574d09e6892d9d4e6015f03"
     else
-      url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.0/bb-v1.12.0-darwin-arm64.tar.gz"
-      sha256 "d93e80e5c60abaf8b69f8af7f86ef7b30c1ce0a206bf3794cd298f3e526f0677"
+      url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.1/bb-v1.12.1-darwin-arm64.tar.gz"
+      sha256 "0e4d5dcfee65837a61b33314f7108f77996d0c032574d09e6892d9d4e6015f03"
     end
   end
 
   on_linux do
-    url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.0/bb-v1.12.0-linux-amd64.tar.gz"
-    sha256 "4f767a6456859316045b081eb9f99678ee26f2251c9e6950b59c1e6964106d7e"
+    url "https://blackbear-releases.nyc3.cdn.digitaloceanspaces.com/cli/v1.12.1/bb-v1.12.1-linux-amd64.tar.gz"
+    sha256 "f31982ed8e771dece6372206b15f0e0c88cbd3e94184e15b00d3651dcb375ecf"
   end
 
   def install
